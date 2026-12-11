@@ -2,6 +2,10 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.0.2] - 2026-12-11
+### Fixed
+- Run the GitHub Actions tests for the repository's default branch; they only targeted `main`, which does not exist on GitHub.
+
 ## [1.0.1] - 2026-12-11
 ### Security
 - Move the Docker image to Node 24 and apply Alpine package updates at build time, because Node 20 is end of life and its image no longer gets OpenSSL fixes.

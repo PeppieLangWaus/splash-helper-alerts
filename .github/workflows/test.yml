@@ -2,9 +2,9 @@ name: Test
 
 on:
   push:
-    branches: [main]
+    branches: [main, ci/add-github-actions-workflow]
   pull_request:
-    branches: [main]
+    branches: [main, ci/add-github-actions-workflow]
 
 jobs:
   test:

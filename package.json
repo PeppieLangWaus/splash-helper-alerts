@@ -1,6 +1,6 @@
 {
   "name": "splash-helper-alerts",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Webhook server to forward Dink alerts from RuneLite to Tasker via Join",
   "main": "src/server.js",
   "scripts": {
