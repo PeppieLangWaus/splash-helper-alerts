@@ -2,6 +2,10 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.0.1] - 2026-12-11
+### Security
+- Move the Docker image to Node 24 and apply Alpine package updates at build time, because Node 20 is end of life and its image no longer gets OpenSSL fixes.
+
 ## [1.0.0] - 2026-07-06
 
 ### Added

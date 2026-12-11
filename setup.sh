@@ -11,7 +11,7 @@ echo ""
 
 # Check Node.js
 if ! command -v node &> /dev/null; then
-    echo "❌ Node.js not found. Please install Node.js 18+ from https://nodejs.org/"
+    echo "❌ Node.js not found. Please install Node.js 24+ from https://nodejs.org/"
     exit 1
 fi
 

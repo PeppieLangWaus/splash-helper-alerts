@@ -10,7 +10,7 @@ echo.
 REM Check Node.js
 where node >nul 2>nul
 if %ERRORLEVEL% NEQ 0 (
-    echo ❌ Node.js not found. Please install Node.js 18+ from https://nodejs.org/
+    echo ❌ Node.js not found. Please install Node.js 24+ from https://nodejs.org/
     exit /b 1
 )
 

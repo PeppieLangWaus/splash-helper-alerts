@@ -54,7 +54,7 @@ Tasker on Android Phone
 
 ### Environment
 
-- Node.js 18+ or 20+
+- Node.js 24
 - npm or yarn
 
 ## Installation
